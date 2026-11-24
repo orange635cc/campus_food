@@ -1,0 +1,179 @@
+{
+  "project": "campus_food",
+  "generatedAt": "2026-11-24T02:32:19.947Z",
+  "environment": {
+    "browser": "Chrome (headless=new)",
+    "protocol": "Chrome DevTools Protocol",
+    "desktopViewport": "1440x960",
+    "smallDesktopViewport": "1280x800",
+    "api": "高德 JS API + Web 服务 API（真实接口）"
+  },
+  "summary": {
+    "total": 32,
+    "passed": 32,
+    "failed": 0,
+    "uncaughtExceptions": 0
+  },
+  "assertions": [
+    {
+      "id": "S1-1",
+      "name": "地图初始化成功",
+      "ok": true
+    },
+    {
+      "id": "S1-2",
+      "name": "默认关键词自动搜索返回结果",
+      "ok": true
+    },
+    {
+      "id": "S1-3",
+      "name": "列表渲染条数与数据源一致",
+      "ok": true
+    },
+    {
+      "id": "S1-4",
+      "name": "地图标记已渲染",
+      "ok": true
+    },
+    {
+      "id": "S1-5",
+      "name": "1440x960 桌面视口",
+      "ok": true
+    },
+    {
+      "id": "S2-1",
+      "name": "快捷标签触发搜索",
+      "ok": true
+    },
+    {
+      "id": "S2-2",
+      "name": "结果提示含数量",
+      "ok": true
+    },
+    {
+      "id": "S2-3",
+      "name": "每张卡片含收藏与去这里入口",
+      "ok": true
+    },
+    {
+      "id": "S3-1",
+      "name": "评分降序排序生效",
+      "ok": true
+    },
+    {
+      "id": "S4-1",
+      "name": "中档价格筛选生效",
+      "ok": true
+    },
+    {
+      "id": "S5-1",
+      "name": "点击卡片图标收藏 3 家",
+      "ok": true
+    },
+    {
+      "id": "S5-2",
+      "name": "卡片图标变为已收藏态",
+      "ok": true
+    },
+    {
+      "id": "S5-3",
+      "name": "右侧面板同步 3 条",
+      "ok": true
+    },
+    {
+      "id": "S5-4",
+      "name": "localStorage 持久化 3 条",
+      "ok": true
+    },
+    {
+      "id": "S5-5",
+      "name": "收藏成功 toast 文案",
+      "ok": true
+    },
+    {
+      "id": "S6-1",
+      "name": "点击卡片弹出地图详情窗",
+      "ok": true
+    },
+    {
+      "id": "S6-2",
+      "name": "卡片高亮联动",
+      "ok": true
+    },
+    {
+      "id": "S6-3",
+      "name": "详情窗含去这里按钮",
+      "ok": true
+    },
+    {
+      "id": "S7-1",
+      "name": "路线面板打开",
+      "ok": true
+    },
+    {
+      "id": "S7-2",
+      "name": "路线结果含距离与时长",
+      "ok": true
+    },
+    {
+      "id": "S7-3",
+      "name": "步行/公交双模式入口",
+      "ok": true
+    },
+    {
+      "id": "S8-1",
+      "name": "切换到我的收藏视图",
+      "ok": true
+    },
+    {
+      "id": "S8-2",
+      "name": "收藏视图列表为 3 家",
+      "ok": true
+    },
+    {
+      "id": "S9-1",
+      "name": "刷新后收藏恢复 3 条",
+      "ok": true
+    },
+    {
+      "id": "S9-2",
+      "name": "刷新后图标与计数一致",
+      "ok": true
+    },
+    {
+      "id": "S10-1",
+      "name": "面板移除按钮生效",
+      "ok": true
+    },
+    {
+      "id": "S10-2",
+      "name": "移除 toast 与计数同步",
+      "ok": true
+    },
+    {
+      "id": "S11-1",
+      "name": "空态文案与计数",
+      "ok": true
+    },
+    {
+      "id": "S12-1",
+      "name": "1280x800 桌面视口无横向溢出",
+      "ok": true
+    },
+    {
+      "id": "S12-2",
+      "name": "1280x800 收藏面板与列表同时可见",
+      "ok": true
+    },
+    {
+      "id": "D-1",
+      "name": "存储记录字段完整",
+      "ok": true
+    },
+    {
+      "id": "D-2",
+      "name": "存储记录含有效坐标",
+      "ok": true
+    }
+  ]
+}
