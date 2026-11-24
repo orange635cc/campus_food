@@ -9,8 +9,8 @@
     "api": "高德 JS API + Web 服务 API（真实接口）"
   },
   "summary": {
-    "total": 32,
-    "passed": 32,
+    "total": 34,
+    "passed": 34,
     "failed": 0,
     "uncaughtExceptions": 0
   },
@@ -173,6 +173,16 @@
     {
       "id": "D-2",
       "name": "存储记录含有效坐标",
+      "ok": true
+    },
+    {
+      "id": "S13-1",
+      "name": "公交模式请求真实换乘方案",
+      "ok": true
+    },
+    {
+      "id": "S13-2",
+      "name": "公交结果含换乘链路与地图轨迹",
       "ok": true
     }
   ]

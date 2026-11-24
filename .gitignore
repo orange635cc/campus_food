@@ -6,7 +6,7 @@ config.local.js
 *.key
 
 # 本地测试脚手架
-.test/
+.test*/
 scripts/verify.mjs
 
 # 开发工具与智能体配置（不属于交付物）
